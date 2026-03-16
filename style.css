@@ -1,0 +1,51 @@
+body {
+    /* background-image: url("station.jpg"); */
+    background-size: cover;
+    /* font-family:'Times New Roman', Times, serif; */
+    font-weight: bold;
+    text-align: center;
+}
+
+section{
+    background-color: rgb(188, 167, 167);
+    padding: 1rem;
+    border: black solid 0.1rem;
+    border-radius: 1rem;
+}
+
+.player-container{
+    display: flex;
+    justify-content: center;
+}
+
+h2 {
+    font-size: 30px;
+    margin-top: 0;
+    margin-bottom: 20px;
+}
+
+p {
+    font-size: 1.5rem;
+}
+
+button {
+    border: none;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    color: rgb(0, 0, 0);
+    font-weight: bold;
+    margin-bottom: 5;
+    border-radius: 8px;
+}
+
+#increment {
+    background: rgb(255, 255, 255);
+    width: 8rem;
+}
+
+#save {
+    margin-top: 1rem;
+    background: rgba(52, 154, 52, 0.812);
+    width: 5rem;
+}
+
