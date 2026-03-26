@@ -15,7 +15,9 @@ function increment2() {
 }
 
 function saved() {
-    save.textContent += ` ${countP1} - ${countP2}`
+    let scoreEntry = document.createElement("li")
+    scoreEntry.textContent = `${countP1} - ${countP2}`
+    save.appendChild(scoreEntry)
     countP1 = 0
     countP2 = 0
     counter1.textContent = countP1

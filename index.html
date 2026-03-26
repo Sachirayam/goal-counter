@@ -1,37 +1,39 @@
 <html>
     <head>
         <link rel="stylesheet" href="style.css">
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
     </head>
     <body>
         <nav>
-            <h1 id='player1'>Player1</h1>
+            <h1 id='player1'><i class="fa-solid fa-user-group"></i>Name</h1>
             <h2>VS</h2>
-            <h1 id='player2'>Player2</h1>
+            <h1 id='player2'><i class="fa-solid fa-user-group"></i>Name</h1>
         </nav>
         <section>
             <div class="player-container">
                 <div class="p1">
-                    <h2 id="player1">p1</h2>
+                    <h2 id="player1">Team1</h2>
                     <div class="counter">
                         <p id="counter1">0</p>
                     </div>
                 </div>
                 <div class="p2">
-                    <h2 id="player2">p2</h2>
+                    <h2 id="player2">Team2</h2>
                     <div class="counter">
                         <p id="counter2">0</p>
                     </div>
                 </div>
             </div>
             <div class="functions">
-                <div>
-                    <button id="increment" onclick="increment1()">ADD</button>
-                    <button id="increment" onclick="increment2()">ADD</button>
+                <div class="button-row">
+                    <button id="increment1" onclick="increment1()">ADD</button>
+                    <button id="increment2" onclick="increment2()">ADD</button>
                 </div>
-                <p id="save">History:</p>
+                <p class="history-title">Game History:</p>
+                <ul id="save" class="history-list"></ul>
             </div>
+            <button onclick="saved()">SAVE</button>
         </section>
-        <button onclick="saved()">SAVE</button>
         <script src="index.js"></script>
     </body>
 </html>
