@@ -1,12 +1,23 @@
-// document.getElementById("count-el").innerText = 5
+let save = document.getElementById("save")
+let counter1 = document.getElementById("counter1")
+let counter2 = document.getElementById("counter2")
+let countP1 = 0;
+let countP2 = 0
 
-let count = 0;
-let counter = document.getElementById("counter")
-
-function increment() {
-    console.log(count)
-    counter.innerText = count
-    count = count + 1
+function increment1() {
+    countP1 += 1
+    counter1.textContent = countP1
 }
 
-increment()
+function increment2() {
+    countP2 += 1
+    counter2.textContent = countP2
+}
+
+function saved() {
+    save.textContent += ` ${countP1} - ${countP2}`
+    countP1 = 0
+    countP2 = 0
+    counter1.textContent = countP1
+    counter2.textContent = countP2
+}
